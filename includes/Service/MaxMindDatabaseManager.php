@@ -79,6 +79,9 @@ class MaxMindDatabaseManager {
 			return new \WP_Error( 'jtzl_bm_maxmind_no_key', __( 'MaxMind license key is required.', 'jtzl-bot-maze' ) );
 		}
 
+		// WordPress loads wp_tempnam() only in the admin; the weekly cron update runs outside it.
+		require_once ABSPATH . 'wp-admin/includes/file.php';
+
 		$url      = sprintf( self::DOWNLOAD_URL, rawurlencode( $license_key ) );
 		$tmp_file = wp_tempnam( 'jtzl_bm_maxmind_' );
 
