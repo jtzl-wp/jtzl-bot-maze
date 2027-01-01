@@ -2,7 +2,7 @@
 Contributors: jtzl, yoren
 Tags: security, bot-protection, anti-scraping, honeypot, ai-bot
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 1.6.4
 License: GPL-2.0-or-later
@@ -179,6 +179,7 @@ This fetch only runs while the Cloudflare trusted client IP header is selected. 
 = 1.6.4 =
 * Fixed the "Download Database" and "Regenerate Trap Maze" buttons, which did nothing when clicked. The scripts behind the settings page were missing from the plugin package. The page now also shows the MaxMind license key field only when MaxMind is selected, and shows the privacy notice for the GeoIP provider you choose, including the warning that ip-api.com receives visitor IP addresses.
 * Fixed the weekly MaxMind database update, which could stop with a fatal error when WordPress ran it in the background, leaving the country database out of date.
+* Bumped "Tested up to" to WordPress 7.2.
 
 = 1.6.3 =
 * Fixed two AbuseIPDB links that led to a "page not found" error. In Settings > Bot Maze, the "Generate an API key" step now opens AbuseIPDB's API key page, and "AbuseIPDB Terms" now opens their Terms of Use. This readme had both broken links, and the suggested privacy-policy text had the broken Terms link; all of them are corrected.
