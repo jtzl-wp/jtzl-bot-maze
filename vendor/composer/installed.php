@@ -3,7 +3,7 @@
         'name' => 'jtzl/bot-maze',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '9217fc5f79686b2d20f820592b7aa467aaa7362c',
+        'reference' => 'ee8dc80f403051acdd6691812902d6400c6ec9c0',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'jtzl/bot-maze' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '9217fc5f79686b2d20f820592b7aa467aaa7362c',
+            'reference' => 'ee8dc80f403051acdd6691812902d6400c6ec9c0',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
